@@ -8,7 +8,7 @@
     <div>
         <h1 class="text-3xl font-semibold">Collin DiMaio</h1>
         <h3 class="text-lg">Software Engineer</h3>
-        <p class=""><a href="https://github.com/CollinDiMaio" class="text-cyan-400 hover:text-cyan-500">Github</a> | <a href="https://gitlab.com/wgu-gitlab-environment/student-repos/cdimai6" class="text-amber-500 hover:text-amber-600">Gitlab</a> | dimaiocollin@gmail.com</p>
+        <p class=""><a href="https://github.com/CollinDiMaio" class="text-cyan-400 hover:text-cyan-500">Github</a> | <a href="www.linkedin.com/in/collin-dimaio-7334ab43b" class="text-amber-500 hover:text-amber-600">LinkedIn</a> | dimaiocollin@gmail.com</p>
     </div>
 </div>
 
