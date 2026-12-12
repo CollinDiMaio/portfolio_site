@@ -1,22 +1,19 @@
 <script>
-
+    import { projects } from '$lib/data/projects';
+    import ProjectCard from '$lib/components/ProjectCard.svelte';
 </script>
 
-<style>
-* {
-    font-family: 'Source Code Pro', monospace;
-}
 
-body {
-    background-color: #0a0a0a;
-    color: #b8b8b8;
-    
-}
-</style>
-<body>
-    <div class="header">
-        <h1>Collin DiMaio</h1>
-        <h3>Portfolio</h3>
-        <p>This is my portfolio for projects and things</p>
+<div class="flex justify-center my-8">
+    <div>
+        <h1 class="text-3xl font-semibold">Collin DiMaio</h1>
+        <h3 class="text-lg">Software Engineer</h3>
+        <p class=""><a href="https://github.com/CollinDiMaio" class="text-cyan-400 hover:text-cyan-500">Github</a> | <a href="www.linkedin.com/in/collin-dimaio-7334ab43b" class="text-amber-500 hover:text-amber-600">LinkedIn</a> | dimaiocollin@gmail.com</p>
     </div>
-</body>
+</div>
+
+<div class="flex gap-6 flex-wrap justify-evenly">
+    {#each projects as project}
+        <ProjectCard {project} />
+    {/each}
+</div>
