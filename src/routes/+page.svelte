@@ -1,6 +1,7 @@
 <script>
     import { projects } from '$lib/data/projects';
     import ProjectCard from '$lib/components/ProjectCard.svelte';
+
 </script>
 
 
