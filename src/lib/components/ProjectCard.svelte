@@ -21,16 +21,16 @@
     }
 </script>
 <!--TODO: Style project cards-->
-<div class="w-1/4 border-3 border-white rounded-lg p-10">
+<div class="min-w-1 border-3 border-white rounded-lg p-10">
     <img src={project.image} alt={project.id} />
 
     <p class="text-xl font-bold p-3">{project.title}</p>
 
     <p class="p-3">{project.description}</p>
 
-    <div class="m-1">
+    <div class="m-1 flex flex-wrap">
         {#each project.technologies as technology}
-            <span class="p-1 border-2 rounded-md m-1 {RandomColor()}">{technology}</span>
+            <span class="min-w-1 p-1 border-2 rounded-md m-1 {RandomColor()}">{technology}</span>
         {/each}
     </div>
     <br>
