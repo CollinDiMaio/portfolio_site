@@ -21,7 +21,7 @@
     }
 </script>
 <!--TODO: Style project cards-->
-<div class="min-w-1 border-3 border-white rounded-lg p-10">
+<div class="min-w-1 border-3 border-white rounded-lg p-10 flex flex-col justify-around">
     <img src={project.image} alt={project.id} />
 
     <p class="text-xl font-bold p-3">{project.title}</p>
@@ -35,5 +35,6 @@
     </div>
     <br>
         <span class="{project.status == 'Complete' ? 'bg-green-500' : 'bg-yellow-500'} p-1 m-1">{project.status}</span>
+        <a href="{project.repoUrl}"><img src="images/GitHub_Invertocat_White.svg" class="m-2 p-1 max-w-15" alt="Github Logo link to repository"/></a>
 </div>
 
