@@ -19,5 +19,6 @@ export default defineConfig({
 		}),
 
 		tailwindcss(),
-	]
+	],
+	base: "/portfolio_site",
 });
